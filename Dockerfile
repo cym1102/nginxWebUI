@@ -1,4 +1,4 @@
-FROM alpine:3.24.3
+FROM alpine:3.24
 ENV LANG=zh_CN.UTF-8 \
     TZ=Asia/Shanghai \
     PS1="\u@\h:\w \$ "
